@@ -1,0 +1,5 @@
+# Sitio estático: se publica la carpeta tal cual.
+# La función de IA (opcional) solo se despliega con Netlify CLI o con Git, no con Netlify Drop.
+[build]
+  publish = "."
+  functions = "netlify/functions"
