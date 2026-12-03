@@ -24,6 +24,22 @@ To switch on Claude:
 
 The function lives in netlify/functions/ai.mjs and answers on /api/ai.
 
+## Install it as an app
+
+Android, as an APK (free, via PWABuilder):
+1. Deploy the site to Netlify first and open it once to check it works.
+2. On a computer go to https://www.pwabuilder.com, paste the site address and press Start.
+3. Press Package For Stores, choose Google Play (Android), keep the suggested Package ID, set the app name, and pick Signing key: New.
+4. Download the package. Keep the whole zip safe: the signing key in it is needed for any future version of the app.
+5. Copy assetlinks.json from that zip into the well-known folder here (replace the placeholder file), then redeploy. Netlify drag-and-drop skips folders starting with a dot, so _redirects serves it at /.well-known/assetlinks.json. Without it the app still works but shows a browser address bar.
+6. Send the .apk file to the phone, open it and allow installing from that source.
+
+Android without an APK: open the site in Chrome, menu, Install app (or Add to Home screen, Install). Chrome builds a real app from it.
+
+iPhone (APK files do not work on iOS): open the site in Safari, then Share (iOS 26: the three dots next to the address bar, then Share), Add to Home Screen, keep Open as Web App on, Add. The Home Screen app keeps its own saved data, separate from Safari, so use the icon from then on.
+
+The installed app loads this website, so changes you deploy show up in the app without reinstalling.
+
 ## Privacy
 
 The site shows where Paula will be on each date. It sends noindex headers and a robots.txt, but anyone with the link can open it, so keep the URL private (a random site name helps). Netlify's site password protection is an option on paid plans.
@@ -49,6 +65,8 @@ Add ?hoy=2027-04-20 to the URL, or set a date in Pasaporte > Ajustes. A bar at t
 - js/data-phrases.js: phrasebooks
 - js/data-options.js: the plan options for each stop (text, pros and cons, mini itinerary, and optional date changes)
 - js/app.js: the app; css/styles.css: styles
+- icons/: app icons (maskable-*.png are the Android versions with extra margin)
+- well-known/assetlinks.json: Android app link file (placeholder until you make the APK)
 
 Entry requirements were checked in December 2026 for an Argentine passport. They change, so re-check official sources before each leg.
 

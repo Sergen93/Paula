@@ -1,0 +1,3 @@
+# Netlify drag-and-drop skips folders that start with a dot, so the Android app link file
+# lives in "well-known" and is served at /.well-known/ through this rewrite.
+/.well-known/*  /well-known/:splat  200!
