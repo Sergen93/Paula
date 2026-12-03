@@ -51,7 +51,7 @@ window.TRIP = {
     { id: "v11", date: "2027-04-28", f: "Egipto", fc: "", t: "Pekín", tc: "PEK", via: [["Chengdu", "", "chengdu"]], stop: "china", note: "¿Chengdu es escala o te quedás unos días? Si te quedás, mirá la guía de China." },
     { id: "v12", date: "2027-05-19", f: "Pekín", fc: "PEK", t: "Seúl", tc: "ICN", stop: "corea", note: "Llegás a Incheon. Antes: K-ETA aprobada." },
     { id: "v13", date: "2027-05-27", f: "Seúl", fc: "GMP", t: "Osaka", tc: "KIX", stop: "japon", note: "Salís de Gimpo (más cerca del centro de Seúl)." },
-    { id: "v14", date: "2027-06-17", f: "Tokio", fc: "NRT", t: "Johannesburgo", tc: "JNB", via: [["Dubái", "DXB", "dubai"]], stop: "", note: "Llegás a Johannesburgo el 18/06." },
+    { id: "v14", date: "2027-06-17", f: "Tokio", fc: "NRT", t: "Johannesburgo", tc: "JNB", via: [["Dubái", "DXB", "dubai"]], stop: "", after: "japon", note: "Llegás a Johannesburgo el 18/06." },
     { id: "v15", date: "2027-06-18", f: "Johannesburgo", fc: "JNB", t: "Kruger", tc: "MQP", stop: "kruger", note: "Conexión en el mismo aeropuerto. Kruger Mpumalanga queda cerca de Mbombela." },
     { id: "v16", date: "2027-06-22", f: "Kruger", fc: "MQP", t: "Gqeberha", tc: "PLZ", via: [["Johannesburgo", "JNB", "johannesburgo"]], stop: "ruta-jardin", note: "Gqeberha es el nuevo nombre de Port Elizabeth." },
     { id: "v17", date: "2027-06-28", f: "Ruta Jardín", fc: "", t: "Ciudad del Cabo", tc: "", stop: "ciudad-del-cabo", own: true, land: true, note: "Por tierra (auto, Baz Bus o tour). Fecha estimada." },

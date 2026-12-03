@@ -1,8 +1,8 @@
 /* Service worker: deja la guía disponible sin conexión */
-const VERSION = 'paula-v1';
+const VERSION = 'paula-v2';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
-  './js/worldmask.js', './js/data-trip.js', './js/data-general.js', './js/data-phrases.js',
+  './js/worldmask.js', './js/data-trip.js', './js/data-general.js', './js/data-phrases.js', './js/data-options.js',
   './js/data-europa.js', './js/data-oriente.js', './js/data-asia.js', './js/data-africa.js', './js/app.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-64.png'
 ];

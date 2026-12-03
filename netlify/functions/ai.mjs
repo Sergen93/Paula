@@ -28,7 +28,7 @@ export default async (req) => {
       'Texto: """' + clip(p.text, 600) + '"""';
   } else if (p.mode === 'ask') {
     prompt = 'Sos una asistente de viaje experta y cálida que habla en castellano rioplatense (voseo). Paula es argentina, vive en Australia y viaja sola por el mundo en 2027. ' +
-      'Contexto: ' + clip(p.place, 200) + '. Respondé su pregunta de forma práctica y breve (máximo 180 palabras), priorizando su seguridad como mujer que viaja sola. ' +
+      'Contexto: ' + clip(p.place, 500) + '. Respondé su pregunta de forma práctica y breve (máximo 180 palabras), priorizando su seguridad como mujer que viaja sola. ' +
       'Si algo puede haber cambiado (precios, horarios, requisitos), decilo y sugerí verificar en fuentes oficiales. Sin markdown.\n' +
       'Pregunta: """' + clip(p.q, 600) + '"""';
   } else {

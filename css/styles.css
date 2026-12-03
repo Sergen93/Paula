@@ -100,7 +100,7 @@ label.f>span{color:var(--muted)}
 .tag{display:inline-block;font-size:13px;font-weight:600;line-height:1;padding:5px 9px;border-radius:999px;background:var(--bg2);color:var(--muted);white-space:nowrap}
 .tag.ojo{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
 .tag.seguro{background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue)}
-.tag.top{background:var(--rc,var(--blue));color:var(--on-blue)}
+.tag.hi{background:var(--rc,var(--blue));color:var(--on-blue)}
 .cc{font:700 14px/1 var(--fd);letter-spacing:.06em;border:1.5px solid currentColor;border-radius:6px;padding:3px 5px;color:var(--rc,var(--muted))}
 .rdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--rc)}
 .prog{height:8px;border-radius:99px;background:var(--bg2);overflow:hidden}
@@ -350,3 +350,49 @@ footer.foot p{margin:0 0 6px}
 main:focus{outline:none}
 .simbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 16px;font-weight:600;font-size:15px}
 
+
+/* Planes a elección, fechas y paradas a medida */
+.opts{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.opt{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
+.opt.on{border-color:var(--rc,var(--blue));box-shadow:inset 0 0 0 1.5px var(--rc,var(--blue))}
+.opt-h{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.opt-h h3{margin:0;font-size:24px;line-height:1.1}
+.opt-h .tag{flex:none;display:inline-flex;align-items:center;gap:3px}
+.opt p{margin:0}
+.opt>.row{margin-top:auto;padding-top:4px}
+.tag .i{display:inline-block;width:14px;height:14px;vertical-align:-2px}
+.pc{display:grid;gap:6px 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.pc small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+.pc .dots li{padding:3px 0 3px 18px}
+.pc .dots li::before{top:12px}
+.pro li::before{background:var(--ok)}
+.plan.sm li{padding:6px 0;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:10px}
+.plan.sm b{font-size:16px}
+.plan.sm li:last-child{border-bottom:0}
+.odate{display:flex;gap:8px;align-items:flex-start;font-size:14px;font-weight:600}
+.odate .i{flex:none;width:18px;height:18px;color:var(--rc,var(--blue));margin-top:2px}
+.pline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;font-size:15px}
+.pline .i{width:18px;height:18px;color:var(--rc,var(--blue));flex:none}
+.pline a{font-weight:600;color:var(--blue)}
+.card>.pline{margin:-4px 0 12px}
+details.pl>summary{align-items:flex-start;flex-wrap:wrap}
+.plh{display:flex;gap:10px;align-items:flex-start;flex:1 1 240px}
+.plh .rdot{margin-top:8px;flex:none}
+.plh small{display:block;font-weight:500;color:var(--muted);font-size:14px;margin-top:2px}
+details.pl>summary .tag{max-width:100%;white-space:normal;line-height:1.2;margin-top:3px}
+.dl li{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dl .rdot{margin-right:8px}
+.dl .btn{flex:none}
+.ckrow{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.ckrow .ck{flex:1;border-bottom:0}
+.addrow{display:flex;gap:8px;margin-top:10px}
+.addrow input{flex:1}
+.addrow .btn{flex:none}
+.xstop .sdate b{color:var(--muted)}
+.xstop .sbody{border-style:dashed;border-width:1.5px}
+.mine{margin-bottom:24px}
+.tbox b.b2{display:block;font-size:22px;line-height:1.15;margin-top:2px}
+.lnk{display:inline-flex;align-items:center;min-height:40px;background:none;border:0;padding:0;color:var(--blue);font:600 15px var(--fb);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media (min-width:900px) and (max-width:1260px){.brand>span:not(.mark){display:none}}
+@media (min-width:900px){.dnav{min-width:0;overflow-x:auto;scrollbar-width:none}.dnav::-webkit-scrollbar{display:none}}
+@media print{.pline a,.lnk,.addrow,.filters{display:none!important}}

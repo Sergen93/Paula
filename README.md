@@ -28,7 +28,14 @@ The function lives in netlify/functions/ai.mjs and answers on /api/ai.
 
 The site shows where Paula will be on each date. It sends noindex headers and a robots.txt, but anyone with the link can open it, so keep the URL private (a random site name helps). Netlify's site password protection is an option on paid plans.
 
-Paula's own data (bookings, notes, expenses, medical card, stamps) is stored only in her browser (localStorage). There is a backup/restore in Pasaporte.
+Paula's own data (bookings, chosen plans, changed dates, extra stops, notes, expenses, medical card, stamps) is stored only in her browser (localStorage). There is a backup/restore in Pasaporte.
+
+## Flexible plans
+
+- "Tus planes" (#planes): Paula picks an option for each part of the trip (for example Rome only, or Rome plus Florence). Some options also move dates (Barcelona/Bilbao split, Garden Route/Cape Town split).
+- She can change any stop's dates (optionally shifting everything after it), add her own stops, filter hotel suggestions by budget, and add her own checklist and packing items.
+- Flights follow the arrival date of the stop they lead to, so the route, calendar export and countdown update on their own.
+- "Cómo se usa" (#ayuda) is a short how-to page in Spanish.
 
 ## Preview "during the trip"
 
@@ -40,6 +47,7 @@ Add ?hoy=2027-04-20 to the URL, or set a date in Pasaporte > Ajustes. A bar at t
 - js/data-europa.js, data-oriente.js, data-asia.js, data-africa.js: destination guides
 - js/data-general.js: alerts, checklists, packing list, safety, transit tips
 - js/data-phrases.js: phrasebooks
+- js/data-options.js: the plan options for each stop (text, pros and cons, mini itinerary, and optional date changes)
 - js/app.js: the app; css/styles.css: styles
 
 Entry requirements were checked in December 2026 for an Argentine passport. They change, so re-check official sources before each leg.
