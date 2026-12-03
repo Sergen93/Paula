@@ -1,1 +1,8 @@
-[]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.paulaporelmundo.twa",
+        "sha256_cert_fingerprints": ["37:46:C4:98:B8:E4:D6:D9:02:00:A7:CC:90:6A:CA:DD:B8:F8:FD:B9:AB:5F:32:FC:9B:AE:A8:5E:F0:C8:19:5F"]
+      }
+    }]
